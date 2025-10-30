@@ -1,0 +1,1782 @@
+<?xml version="1.0" encoding="UTF-8"?><Carparks xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.1.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_Carpark.xsd" xmlns="https://xsd.citymos.net">
+    <carpark id="1" name="public_0">
+        <locations>
+            <in>
+                <roadLink id="5239" offset="0.0" side="inside"/>
+                <roadLink id="1112760588" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="5239" offset="0.0" side="inside"/>
+                <roadLink id="1112760588" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="3" layer="0" length="5.0" width="3.0">289881.77,5519246.67 289883.92,5519239.58 289830.99,5519223.69 289828.85,5519230.77</polygon>
+                <polygon alignmentEdge="3" layer="0" length="5.0" width="3.0">289940.91,5519263.54 289942.70,5519257.31 289893.04,5519243.18 289891.26,5519249.42</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289882.26,5519254.16 289833.05,5519239.02 289831.32,5519244.62 289880.53,5519259.76</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="42" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="2" name="public_1">
+        <locations>
+            <in>
+                <roadLink id="1112761006" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761006" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290051.41,5519298.81 290061.88,5519302.06 290063.80,5519295.93 290053.33,5519292.68</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="3" name="public_2">
+        <locations>
+            <in>
+                <roadLink id="1112760984" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760984" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290075.06,5519294.18 290086.30,5519297.41 290087.93,5519291.77 290076.69,5519288.55</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="4" name="public_3">
+        <locations>
+            <in>
+                <roadLink id="-5641" offset="0.0" side="inside"/>
+                <roadLink id="-5642" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-5641" offset="0.0" side="inside"/>
+                <roadLink id="-5642" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290098.09,5519308.90 290111.24,5519312.87 290114.35,5519302.64 290101.20,5519298.67</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="8" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="5" name="public_4">
+        <locations>
+            <in>
+                <roadLink id="5244" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="5244" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290135.19,5519311.94 290145.27,5519315.11 290146.96,5519309.80 290136.88,5519306.63</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="6" name="public_5">
+        <locations>
+            <in>
+                <roadLink id="1112761147" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761147" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290147.80,5519327.83 290161.65,5519332.26 290163.34,5519326.99 290149.50,5519322.56</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290168.65,5519334.32 290191.35,5519341.25 290193.29,5519334.94 290170.59,5519328.01</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="14" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="7" name="public_6">
+        <locations>
+            <in>
+                <roadLink id="1112761146" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761146" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290174.94,5519324.95 290191.58,5519330.27 290193.39,5519324.67 290176.75,5519319.34</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="5" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="8" name="public_7">
+        <locations>
+            <in>
+                <roadLink id="1112761020" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761020" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290206.68,5519334.88 290217.34,5519338.03 290219.19,5519331.81 290208.53,5519328.66</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="9" name="public_8">
+        <locations>
+            <in>
+                <roadLink id="1112761026" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761026" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290230.16,5519342.16 290240.32,5519344.75 290242.14,5519337.66 290231.99,5519335.06</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="10" name="public_9">
+        <locations>
+            <in>
+                <roadLink id="1112760545" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760545" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290258.04,5519362.88 290265.86,5519364.99 290268.06,5519356.86 290260.25,5519354.75</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290263.04,5519352.22 290266.91,5519353.56 290269.01,5519347.55 290265.14,5519346.20</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="11" name="public_10">
+        <locations>
+            <in>
+                <roadLink id="-127096355" offset="0.0" side="inside"/>
+                <roadLink id="-536670926" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-127096355" offset="0.0" side="inside"/>
+                <roadLink id="-536670926" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290279.13,5519365.81 290293.99,5519370.00 290297.32,5519358.26 290282.47,5519354.07</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="12" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="12" name="public_11">
+        <locations>
+            <in>
+                <roadLink id="1112760642" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760642" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290308.55,5519376.89 290320.54,5519380.81 290322.68,5519374.31 290310.69,5519370.39</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290332.26,5519385.13 290351.04,5519390.71 290353.02,5519384.10 290334.24,5519378.51</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="10" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="13" name="public_12">
+        <locations>
+            <in>
+                <roadLink id="5259" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="5259" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="14" name="public_13">
+        <locations>
+            <in>
+                <roadLink id="1112760547" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760547" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290354.20,5519381.38 290365.15,5519384.57 290366.99,5519378.30 290356.04,5519375.11</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="4" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="15" name="public_14">
+        <locations>
+            <in>
+                <roadLink id="1112760551" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760551" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290379.49,5519389.13 290394.44,5519393.27 290396.17,5519387.05 290381.22,5519382.91</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290387.10,5519402.13 290390.43,5519403.25 290392.64,5519396.72 290389.31,5519395.59</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="6" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="16" name="public_15">
+        <locations>
+            <in>
+                <roadLink id="1112761157" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761157" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290411.72,5519407.77 290416.78,5519408.69 290417.84,5519402.84 290412.78,5519401.93</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290425.30,5519408.93 290436.13,5519407.89 290435.56,5519402.01 290424.73,5519403.05</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="4" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="17" name="public_16">
+        <locations>
+            <in>
+                <roadLink id="1112761166" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761166" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290454.91,5519399.96 290461.65,5519395.45 290458.40,5519390.63 290451.67,5519395.14</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290468.51,5519390.47 290477.23,5519376.15 290471.25,5519372.53 290462.53,5519386.84</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="9" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="18" name="public_17">
+        <locations>
+            <in>
+                <roadLink id="1112761156" offset="0.0" side="inside"/>
+                <roadLink id="1112761165" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761156" offset="0.0" side="inside"/>
+                <roadLink id="1112761165" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290427.34,5519399.44 290437.14,5519397.95 290436.26,5519392.15 290426.46,5519393.64</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290445.70,5519394.34 290454.78,5519387.87 290451.34,5519383.07 290442.26,5519389.54</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290459.75,5519383.91 290468.65,5519370.46 290463.35,5519366.98 290454.45,5519380.43</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290469.87,5519365.93 290474.27,5519352.36 290469.00,5519350.66 290464.60,5519364.23</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="15" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="19" name="public_18">
+        <locations>
+            <in>
+                <roadLink id="1112760705" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760705" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290500.73,5519298.92 290506.75,5519279.89 290500.94,5519278.06 290494.91,5519297.09</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="7" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="20" name="public_19">
+        <locations>
+            <in>
+                <roadLink id="1112761175" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761175" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290506.35,5519203.54 290516.83,5519207.08 290519.50,5519199.25 290509.02,5519195.71</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="3" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="21" name="public_20">
+        <locations>
+            <in>
+                <roadLink id="1112761174" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761174" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290529.24,5519190.69 290520.29,5519219.09 290527.06,5519221.21 290536.01,5519192.81</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="9" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="22" name="public_21">
+        <locations>
+            <in>
+                <roadLink id="1112761185" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761185" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290544.05,5519160.65 290547.45,5519151.17 290541.70,5519149.12 290538.29,5519158.60</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290553.22,5519132.92 290559.71,5519113.49 290553.61,5519111.47 290547.13,5519130.89</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="9" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="23" name="public_22">
+        <locations>
+            <in>
+                <roadLink id="-1112760579" offset="0.0" side="inside"/>
+                <roadLink id="-1112760582" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-1112760579" offset="0.0" side="inside"/>
+                <roadLink id="-1112760582" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290302.95,5519184.16 290323.86,5519189.80 290327.17,5519177.61 290306.27,5519171.96</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="14" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="24" name="public_23">
+        <locations>
+            <in>
+                <roadLink id="-1112760568" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-1112760568" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289954.27,5518985.90 290041.56,5519013.26 290043.89,5519005.87 289956.60,5518978.52</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="27" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="25" name="public_24">
+        <locations>
+            <in>
+                <roadLink id="-1112760815" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-1112760815" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290044.44,5519027.79 289947.88,5519000.51 289945.49,5519008.90 290042.06,5519036.18</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="26" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="26" name="public_25">
+        <locations>
+            <in>
+                <roadLink id="1112761194" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761194" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289899.61,5519000.25 289919.58,5519000.39 289919.62,5518993.98 289899.66,5518993.84</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="6" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="27" name="public_26">
+        <locations>
+            <in>
+                <roadLink id="1112760795" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760795" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290092.40,5518953.54 290114.89,5518883.07 290026.47,5518855.03 290003.98,5518925.50</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290003.81,5518925.08 290014.16,5518892.77 289972.75,5518879.59 289962.40,5518911.90</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290019.34,5518877.05 290026.90,5518855.26 289987.84,5518841.79 289980.28,5518863.58</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="359" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="28" name="private_0">
+        <locations>
+            <in>
+                <roadLink id="1112760958" offset="0.0" side="inside"/>
+                <roadLink id="1112760951" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760958" offset="0.0" side="inside"/>
+                <roadLink id="1112760951" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290587.05,5518959.06 290600.80,5518952.46 290595.35,5518941.17 290581.60,5518947.77</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290624.50,5519059.88 290655.77,5519058.67 290655.39,5519048.85 290624.12,5519050.07</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="21" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="29" name="private_1">
+        <locations>
+            <in>
+                <roadLink id="1112760965" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760965" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290605.18,5519206.57 290616.88,5519169.20 290610.44,5519167.19 290598.75,5519204.56</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="15" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="30" name="private_2">
+        <locations>
+            <in>
+                <roadLink id="1112760773" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760773" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290571.75,5518993.33 290520.70,5518977.96 290514.02,5518999.99 290565.08,5519015.36</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="44" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+            <space count="6" name="charge and park">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                    <charging>
+                        <model name="Basic Charging">
+                            <attribute name="power" type="double">
+                                <double>22000.0</double>
+                            </attribute>
+                            <attribute name="price" type="double">
+                                <double>0.5</double>
+                            </attribute>
+                        </model>
+                    </charging>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="31" name="private_3">
+        <locations>
+            <in>
+                <roadLink id="1112760682" offset="0.0" side="inside"/>
+                <roadLink id="1112760642" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760682" offset="0.0" side="inside"/>
+                <roadLink id="1112760642" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290324.00,5519392.63 290370.76,5519407.20 290373.10,5519399.75 290326.34,5519385.18</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290270.86,5519380.62 290303.23,5519390.64 290305.47,5519383.47 290273.09,5519373.45</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290373.42,5519463.19 290388.26,5519419.53 290380.99,5519417.08 290366.17,5519460.74</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290343.82,5519442.65 290357.90,5519446.74 290367.30,5519414.47 290353.23,5519410.39</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290347.26,5519478.86 290365.82,5519484.02 290371.47,5519463.83 290352.90,5519458.67</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290258.50,5519445.78 290295.23,5519455.72 290301.92,5519431.18 290265.19,5519421.24</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="128" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="32" name="private_4">
+        <locations>
+            <in>
+                <roadLink id="1112760654" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760654" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290446.40,5519367.17 290458.42,5519370.65 290466.25,5519343.80 290454.23,5519340.32</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="17" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="33" name="private_5">
+        <locations>
+            <in>
+                <roadLink id="1112760656" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760656" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290404.05,5519231.16 290430.07,5519239.16 290431.76,5519233.68 290405.74,5519225.67</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290436.39,5519241.37 290463.85,5519250.33 290465.79,5519244.42 290438.33,5519235.46</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="26" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="34" name="private_6">
+        <locations>
+            <in>
+                <roadLink id="-1112760972" offset="0.0" side="inside"/>
+            </in>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290359.55,5519216.55 290385.59,5519224.99 290387.62,5519218.76 290361.57,5519210.33</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290375.32,5519276.76 290380.17,5519262.11 290366.98,5519257.78 290362.13,5519272.42</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="25" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="35" name="private_7">
+        <locations>
+            <in>
+                <roadLink id="1112760657" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760657" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290318.30,5519204.82 290349.88,5519213.90 290351.84,5519207.11 290320.27,5519198.03</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290296.59,5519257.90 290334.65,5519269.73 290339.84,5519253.11 290301.78,5519241.29</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="52" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="36" name="private_8">
+        <locations>
+            <in>
+                <roadLink id="1112760655" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760655" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290355.03,5519174.99 290405.02,5519190.21 290415.40,5519156.30 290365.42,5519141.09</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="73" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="37" name="private_9">
+        <locations>
+            <in>
+                <roadLink id="-1112760977" offset="0.0" side="inside"/>
+            </in>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290289.77,5519157.06 290319.43,5519166.70 290321.79,5519159.48 290292.13,5519149.84</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290302.83,5519102.57 290336.92,5519114.16 290339.46,5519106.73 290305.37,5519095.14</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="24" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="38" name="private_10">
+        <locations>
+            <in>
+                <roadLink id="1112760659" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760659" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290203.26,5519178.20 290221.40,5519183.62 290230.31,5519153.98 290212.16,5519148.56</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290159.34,5519191.05 290175.76,5519137.24 290169.26,5519135.28 290152.84,5519189.07</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290187.86,5519147.48 290200.69,5519151.80 290202.60,5519146.16 290189.77,5519141.84</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="49" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="39" name="private_11">
+        <locations>
+            <in>
+                <roadLink id="1112760662" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760662" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290135.71,5519136.20 290155.86,5519142.55 290159.32,5519131.63 290139.16,5519125.29</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290124.13,5519169.04 290132.20,5519143.08 290125.38,5519140.98 290117.31,5519166.93</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="21" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="40" name="private_12">
+        <locations>
+            <in>
+                <roadLink id="1112760660" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760660" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290101.52,5519119.79 290121.78,5519126.24 290123.70,5519120.25 290103.44,5519113.81</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290083.62,5519159.15 290089.07,5519140.24 290082.64,5519138.39 290077.19,5519157.30</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290090.13,5519132.38 290095.60,5519116.56 290089.78,5519114.56 290084.31,5519130.39</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="20" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="41" name="private_13">
+        <locations>
+            <in>
+                <roadLink id="-1112760648" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-1112760648" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290457.77,5519417.77 290461.68,5519405.19 290454.16,5519402.86 290450.26,5519415.45</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290458.20,5519423.83 290466.29,5519426.55 290474.36,5519402.76 290466.28,5519400.03</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290446.94,5519444.75 290455.63,5519447.06 290461.34,5519425.69 290452.65,5519423.38</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290406.33,5519424.74 290427.50,5519430.85 290429.83,5519422.82 290408.67,5519416.71</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290432.46,5519431.72 290438.62,5519433.36 290441.90,5519421.11 290435.75,5519419.47</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="49" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="42" name="private_14">
+        <locations>
+            <in>
+                <roadLink id="1112760627" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760627" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290248.36,5519424.25 290258.63,5519395.03 290252.15,5519392.76 290241.88,5519421.98</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="10" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="43" name="private_15">
+        <locations>
+            <in>
+                <roadLink id="1112760597" offset="0.0" side="inside"/>
+                <roadLink id="-1112761468" offset="0.53" side="outside"/>
+                <roadLink id="1112760599" offset="0.2" side="outside"/>
+                <roadLink id="-1112761467" offset="0.09" side="outside"/>
+            </in>
+            <out>
+                <roadLink id="1112760597" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290159.23,5519340.02 290161.28,5519334.35 290146.92,5519329.17 290144.86,5519334.85</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290166.76,5519342.23 290196.91,5519352.04 290198.77,5519346.38 290168.61,5519336.56</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290139.45,5519347.24 290167.79,5519356.36 290169.88,5519349.89 290141.55,5519340.77</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290112.98,5519376.23 290126.55,5519329.82 290113.78,5519326.11 290100.20,5519372.52</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290133.66,5519400.77 290162.74,5519410.44 290165.11,5519403.36 290136.02,5519393.69</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="66" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="44" name="private_16">
+        <locations>
+            <in>
+                <roadLink id="1112760985" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760985" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290037.28,5519310.83 290057.16,5519317.38 290059.23,5519311.15 290039.35,5519304.60</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290003.89,5519331.99 290021.60,5519337.66 290025.91,5519324.29 290008.20,5519318.62</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290016.94,5519319.62 290025.96,5519322.84 290031.02,5519308.70 290022.00,5519305.49</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289951.70,5519351.95 289973.14,5519358.92 289978.05,5519343.90 289956.61,5519336.93</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290042.60,5519370.28 290049.75,5519372.80 290063.78,5519333.16 290056.62,5519330.64</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289984.41,5519363.01 290036.46,5519379.11 290039.01,5519370.91 289986.97,5519354.80</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="79" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="45" name="private_17">
+        <locations>
+            <in>
+                <roadLink id="1112760993" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760993" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289900.79,5519308.00 289926.39,5519296.54 289923.74,5519290.64 289898.13,5519302.09</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289902.51,5519266.63 289926.90,5519274.65 289928.81,5519268.85 289904.43,5519260.84</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289921.20,5519284.75 289914.46,5519274.31 289909.17,5519277.71 289915.91,5519288.14</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="33" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="46" name="private_18">
+        <locations>
+            <in>
+                <roadLink id="1112760998" offset="0.0" side="inside"/>
+                <roadLink id="1112760590" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760998" offset="0.0" side="inside"/>
+                <roadLink id="1112760590" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289846.88,5519220.36 289882.97,5519231.20 289885.34,5519223.34 289849.25,5519212.50</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289899.02,5519236.45 289911.25,5519240.31 289913.48,5519233.31 289901.24,5519229.45</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289918.86,5519217.27 289929.01,5519184.97 289923.18,5519183.15 289913.04,5519215.45</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289893.92,5519224.79 289901.27,5519227.30 289921.51,5519168.41 289914.16,5519165.90</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289876.14,5519152.91 289912.06,5519164.32 289913.92,5519158.53 289878.00,5519147.10</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="67" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="47" name="private_19">
+        <locations>
+            <in>
+                <roadLink id="1112761007" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761007" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289982.75,5519262.06 290004.09,5519268.85 290005.89,5519263.23 289984.56,5519256.43</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289973.13,5519244.60 289985.83,5519210.57 289979.24,5519208.12 289966.55,5519242.16</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289986.05,5519237.55 289993.63,5519213.68 289987.57,5519211.77 289979.99,5519235.63</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="37" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="48" name="private_20">
+        <locations>
+            <in>
+                <roadLink id="1112761014" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761014" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290069.49,5519286.35 290087.28,5519291.64 290089.11,5519285.55 290071.30,5519280.26</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290112.54,5519292.58 290119.42,5519270.53 290104.29,5519265.83 290097.41,5519287.89</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290057.21,5519276.41 290062.02,5519261.00 290056.20,5519259.19 290051.38,5519274.61</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290079.79,5519275.44 290084.31,5519260.03 290074.06,5519257.04 290069.53,5519272.45</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="35" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="49" name="private_21">
+        <locations>
+            <in>
+                <roadLink id="1112760599" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760599" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290130.35,5519303.45 290149.73,5519309.73 290151.98,5519302.84 290132.60,5519296.56</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290132.13,5519297.12 290143.77,5519265.72 290136.39,5519263.01 290124.76,5519294.40</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290155.92,5519297.40 290165.80,5519300.29 290167.69,5519293.89 290157.81,5519291.00</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290149.22,5519261.66 290157.62,5519264.03 290160.87,5519252.60 290152.46,5519250.23</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="31" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="50" name="private_22">
+        <locations>
+            <in>
+                <roadLink id="1112761021" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761021" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290205.46,5519267.84 290218.67,5519271.95 290222.29,5519260.40 290209.08,5519256.29</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290175.29,5519315.47 290197.10,5519322.05 290200.84,5519309.72 290179.03,5519303.15</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="33" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="51" name="private_23">
+        <locations>
+            <in>
+                <roadLink id="1112761028" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761028" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290201.93,5519324.56 290224.44,5519331.59 290228.69,5519318.05 290206.19,5519311.02</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290234.17,5519321.83 290242.85,5519294.07 290237.37,5519292.37 290228.69,5519320.13</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="37" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="52" name="private_24">
+        <locations>
+            <in>
+                <roadLink id="1112760628" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760628" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290278.67,5519341.24 290337.13,5519360.66 290339.12,5519354.72 290280.66,5519335.31</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290339.48,5519368.76 290349.08,5519372.04 290351.11,5519366.16 290341.51,5519362.87</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290350.42,5519366.79 290356.57,5519368.38 290360.39,5519353.73 290354.24,5519352.14</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="40" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="53" name="private_25">
+        <locations>
+            <in>
+                <roadLink id="1112760644" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760644" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290357.66,5519373.30 290369.70,5519377.45 290372.44,5519369.61 290360.38,5519365.45</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290377.52,5519379.56 290394.86,5519385.54 290397.42,5519378.17 290380.08,5519372.19</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290398.47,5519376.44 290421.32,5519307.79 290413.87,5519305.32 290391.01,5519373.97</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="39" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="54" name="private_26">
+        <locations>
+            <in>
+                <roadLink id="1112760653" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760653" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290413.23,5519384.26 290431.83,5519390.09 290435.89,5519377.21 290417.30,5519371.38</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="12" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="55" name="private_27">
+        <locations>
+            <in>
+                <roadLink id="1112760766" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112760766" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290407.04,5518948.63 290451.29,5518962.91 290459.29,5518938.29 290415.04,5518924.00</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290453.89,5518955.10 290471.03,5518960.65 290476.38,5518944.17 290459.24,5518938.64</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="100" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="56" name="private_28">
+        <locations>
+            <in>
+                <roadLink id="1112761040" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761040" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290253.53,5519047.35 290269.38,5519052.13 290277.04,5519026.91 290261.19,5519022.13</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="18" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="57" name="private_29">
+        <locations>
+            <in>
+                <roadLink id="1112761046" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761046" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290898.68,5518960.91 290907.74,5518957.66 290905.28,5518950.83 290896.22,5518954.08</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290884.65,5518943.04 290888.71,5518949.44 290893.95,5518946.13 290889.88,5518939.73</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="6" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="58" name="private_30">
+        <locations>
+            <in>
+                <roadLink id="1112761056" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761056" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290887.75,5518903.81 290890.55,5518896.18 290877.65,5518891.48 290874.85,5518899.11</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="4" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="59" name="private_31">
+        <locations>
+            <in>
+                <roadLink id="1112761077" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761077" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290981.98,5519077.63 290989.34,5519087.96 290995.38,5519083.67 290988.02,5519073.35</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290995.34,5519090.42 291016.47,5519094.62 291017.99,5519086.99 290996.85,5519082.79</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290973.92,5519081.52 290979.86,5519090.15 290984.72,5519086.83 290978.77,5519078.19</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="20" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="60" name="private_32">
+        <locations>
+            <in>
+                <roadLink id="1112761066" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761066" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291074.73,5519115.16 291117.05,5519124.60 291119.90,5519111.90 291077.59,5519102.44</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291080.99,5519097.18 291108.74,5519104.78 291110.89,5519096.98 291083.14,5519089.37</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291072.23,5519122.96 291113.61,5519133.41 291115.54,5519125.84 291074.15,5519115.40</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291038.80,5519087.05 291061.26,5519092.93 291062.69,5519087.50 291040.23,5519081.62</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="150" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="61" name="private_33">
+        <locations>
+            <in>
+                <roadLink id="-1112761085" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="-1112761085" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291072.05,5519152.80 291091.04,5519183.78 291098.64,5519179.15 291079.65,5519148.17</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291086.73,5519152.42 291093.85,5519163.91 291098.63,5519160.96 291091.52,5519149.47</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291097.56,5519169.16 291108.42,5519162.57 291105.45,5519157.71 291094.58,5519164.30</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291086.17,5519214.72 291100.99,5519217.90 291102.25,5519212.08 291087.43,5519208.90</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291101.95,5519220.27 291120.67,5519224.46 291122.92,5519214.50 291104.19,5519210.31</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291110.38,5519200.76 291114.20,5519207.17 291120.65,5519203.34 291116.83,5519196.93</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="42" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="62" name="private_34">
+        <locations>
+            <in>
+                <roadLink id="1112761100" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761100" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">291143.82,5519361.11 291129.87,5519365.21 291137.00,5519389.34 291150.95,5519385.24</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="14" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="63" name="private_35">
+        <locations>
+            <in>
+                <roadLink id="1112761110" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761110" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290860.35,5519239.37 290890.57,5519256.22 290906.63,5519227.60 290876.39,5519210.74</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290940.27,5519239.06 290969.47,5519254.32 290973.15,5519247.31 290943.95,5519232.06</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="54" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="64" name="private_36">
+        <locations>
+            <in>
+                <roadLink id="1112761119" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761119" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290884.51,5519428.79 290922.86,5519443.40 290925.46,5519436.64 290887.10,5519422.03</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290879.83,5519440.35 290900.90,5519442.91 290901.80,5519435.56 290880.73,5519432.99</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290934.84,5519445.73 290946.75,5519411.34 290940.23,5519409.10 290928.33,5519443.49</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="44" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="65" name="private_37">
+        <locations>
+            <in>
+                <roadLink id="1112761128" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761128" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290172.25,5518210.28 290342.28,5518256.98 290347.83,5518236.90 290177.80,5518190.20</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="350" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+            <space count="24" name="charge and park">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                    <charging>
+                        <model name="Basic Charging">
+                            <attribute name="power" type="double">
+                                <double>22000.0</double>
+                            </attribute>
+                            <attribute name="price" type="double">
+                                <double>0.5</double>
+                            </attribute>
+                        </model>
+                    </charging>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="66" name="private_38">
+        <locations>
+            <in>
+                <roadLink id="1112761138" offset="0.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761138" offset="0.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">289942.88,5518002.77 290055.26,5518054.57 290067.42,5518028.37 289955.03,5517976.56</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290061.80,5518040.27 290086.39,5518051.07 290091.98,5518038.43 290067.39,5518027.62</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="284" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+    <carpark id="67" name="private_39">
+        <locations>
+            <in>
+                <roadLink id="1112761390" offset="1.0" side="inside"/>
+            </in>
+            <out>
+                <roadLink id="1112761390" offset="1.0" side="inside"/>
+            </out>
+        </locations>
+        <display>
+            <shapes>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290758.39,5518853.49 290763.92,5518836.51 290730.11,5518825.57 290724.58,5518842.55</polygon>
+                <polygon alignmentEdge="0" layer="0" length="5.0" width="3.0">290758.59,5518858.69 290774.07,5518864.07 290784.89,5518833.09 290769.41,5518827.72</polygon>
+            </shapes>
+        </display>
+        <spaces>
+            <space count="38" name="standard parking">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                </features>
+            </space>
+            <space count="2" name="charge and park">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                    <charging>
+                        <model name="Basic Charging">
+                            <attribute name="power" type="double">
+                                <double>380000.0</double>
+                            </attribute>
+                            <attribute name="price" type="double">
+                                <double>0.5</double>
+                            </attribute>
+                        </model>
+                    </charging>
+                </features>
+            </space>
+            <space count="1" name="charge and park">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                    <charging>
+                        <model name="Basic Charging">
+                            <attribute name="power" type="double">
+                                <double>50000.0</double>
+                            </attribute>
+                            <attribute name="price" type="double">
+                                <double>1.0</double>
+                            </attribute>
+                        </model>
+                    </charging>
+                </features>
+            </space>
+            <space count="1" name="charge and park">
+                <features>
+                    <parking>
+                        <price>1.0</price>
+                    </parking>
+                    <charging>
+                        <model name="Basic Charging">
+                            <attribute name="power" type="double">
+                                <double>22000.0</double>
+                            </attribute>
+                            <attribute name="price" type="double">
+                                <double>1.0</double>
+                            </attribute>
+                        </model>
+                    </charging>
+                </features>
+            </space>
+        </spaces>
+    </carpark>
+</Carparks>

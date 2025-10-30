@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bus_config version="2.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_BusConfig.xsd" xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<input_files>
+		<!-- Input: bus line stop sequence CSV + bus stops lanemapping CSV -->
+		<busLinesCSV>input/bus_routes.csv</busLinesCSV>
+		<busStopsCSV>input/bus_stops_lanemapping.csv</busStopsCSV>
+		<!-- Output: generated bus route file -->
+		<busLines>output/bus_routes_from_BRG.xml</busLines>
+	</input_files>
+</bus_config>

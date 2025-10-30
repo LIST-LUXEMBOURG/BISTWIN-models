@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<PrivateAgents xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_PrivateAgentTypes.xsd">
+    <agentClass id="2" name="PRIVATE">
+        <agentType id="1" name="ICE_Vehicle" ratio="0.87">
+            <driver id="1"/>
+            <vehicle id="1"/>
+        </agentType>
+        <agentType id="1006" name="Electric_Vehicle" ratio="0.13">
+            <driver id="1002"/>
+            <vehicle id="1003"/>
+        </agentType>
+    </agentClass>
+    <agentClass id="1001" name="Utility">
+        <agentType id="1002" name="Utility" ratio="1.0">
+            <driver id="1001"/>
+            <vehicle id="1002"/>
+        </agentType>
+    </agentClass>
+</PrivateAgents>

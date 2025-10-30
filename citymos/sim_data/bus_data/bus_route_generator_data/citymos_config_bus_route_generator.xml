@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Config version="5.0.0" xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://xsd.citymos.net CityMoS_Config.xsd">
+	<name>Bus route generator config</name>
+	<settings>
+		<threads>6</threads>
+	</settings>
+	<simulation>
+		<simTime start="00:00:00" duration="01:00:00" timeStep="250" />
+		<seed>1234</seed>
+		<roadNetwork>../../bissen.network.xml</roadNetwork>
+		<traffic>
+			<itineraries>
+				<itineraryFile id="1" name="empty">../../empty-itinerary.xml</itineraryFile>
+			</itineraries>
+			<trafficAssignment>
+				<simple />
+			</trafficAssignment>
+		</traffic>
+		<agentPopulation>
+			<agentPresets>
+				<vehicles>../../agent_population/vehicles.xml</vehicles>
+				<drivers>../../agent_population/drivers.xml</drivers>
+			</agentPresets>
+			<agentTypes>
+				<private>../../agent_population/privateAgents.xml</private>
+				<bus>../../agent_population/busAgents.xml</bus>
+			</agentTypes>
+		</agentPopulation>
+		<trafficLights>../../empty-tls.xml</trafficLights>
+		<bus>bus_config_bus_route_generator.xml</bus>
+	</simulation>
+	<output>
+		<log>
+			<console>
+				<channel severity="debug">setup</channel>
+				<channel severity="debug">Tasks</channel>
+				<channel severity="debug">BusConfig</channel>
+				<channel severity="debug">BusTrafficGenerator</channel>
+				<channel severity="debug">BusRouteGenerator</channel>
+			</console>
+		</log>
+	</output>
+</Config>

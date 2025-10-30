@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<TrafficLightSystem xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.1.0">
+    <trafficLight id="1">
+        <program id="1" name="Default Program" offset="0">
+            <signalGroups>
+                <sg idx="0">-4070 -4071 -4072 -4073 -4080 -4081 -4082 -4083</sg>
+                <sg idx="1">-4060 -4061 -4062 -4063 -4066 -4067 -4068 -4069 -4075 -4076 -4077 -4078</sg>
+            </signalGroups>
+            <intervals>
+                <interval order="0">
+                    <static duration="60000"/>
+                    <state color="g" sgIdx="0"/>
+                    <state color="r" sgIdx="1"/>
+                </interval>
+                <interval order="1">
+                    <static duration="5000"/>
+                    <state color="y" sgIdx="0"/>
+                    <state color="r" sgIdx="1"/>
+                </interval>
+                <interval order="2">
+                    <static duration="45000"/>
+                    <state color="r" sgIdx="0"/>
+                    <state color="g" sgIdx="1"/>
+                </interval>
+                <interval order="3">
+                    <static duration="3000"/>
+                    <state color="r" sgIdx="0"/>
+                    <state color="y" sgIdx="1"/>
+                </interval>
+                <interval order="4">
+                    <static duration="3000"/>
+                    <state color="r" sgIdx="0"/>
+                    <state color="r" sgIdx="1"/>
+                </interval>
+            </intervals>
+        </program>
+        <program id="2" name="Default Program2" offset="0">
+            <signalGroups>
+                <sg idx="0">-4060 -4061 -4062 -4063 -4066 -4067 -4068 -4069 -4070 -4071 -4072 -4073 -4075 -4076 -4077 -4078 -4080 -4081 -4082 -4083</sg>
+            </signalGroups>
+            <intervals>
+                <interval order="0">
+                    <static duration="30000"/>
+                    <state color="g" sgIdx="0"/>
+                </interval>
+            </intervals>
+        </program>
+        <programSequence dayCycle="1" startProgId="1">
+            <immediateSwitch progId="1" time="00:00:00"/>
+            <immediateSwitch progId="2" time="23:00:00"/>
+        </programSequence>
+    </trafficLight>
+</TrafficLightSystem>

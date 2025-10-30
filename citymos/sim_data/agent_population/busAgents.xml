@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<BusAgents xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_BusAgentTypes.xsd">
+    <agentClass id="1000" name="Public buses">
+        <agentType id="1001" name="Diesel Bus" ratio="0.3">
+            <driver id="1000"/>
+            <vehicle id="1001"/>
+        </agentType>
+    </agentClass>
+</BusAgents>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Config xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="5.1.3" xsi:schemaLocation="https://xsd.citymos.net CityMoS_Config.xsd">
+    <name>bissen</name>
+    <settings>
+        <threads>4</threads>
+    </settings>
+    <simulation>
+        <simTime duration="24:00:00" start="00:00:00" timeStep="100"/>
+        <roadNetwork>sim_data/bissen.network.xml</roadNetwork>
+        <traffic>
+            <itineraries>
+                <itineraryFile id="1" name="test">sim_data/empty-itinerary.xml</itineraryFile>
+            </itineraries>
+            <zonalDemand>
+                <zonal id="1" seed="1234">
+                    <zonalOD>sim_data/zonal-demand.xml</zonalOD>
+                    <generatedZonalItineraries>sim_data/generatedZonalItineraries</generatedZonalItineraries>
+                </zonal>
+            </zonalDemand>
+            <trafficAssignment placementMode="BEST">
+                <simple/>
+            </trafficAssignment>
+        </traffic>
+        <agentPopulation>
+            <agentPresets>
+                <vehicles>sim_data/agent_population/vehicles.xml</vehicles>
+                <drivers>sim_data/agent_population/drivers.xml</drivers>
+                <overrides>sim_data/agent_population/overrides.xml</overrides>
+            </agentPresets>
+            <agentTypes>
+                <private>sim_data/agent_population/privateAgents.xml</private>
+                <bus>sim_data/agent_population/busAgents.xml</bus>
+            </agentTypes>
+        </agentPopulation>
+        <carparks carparksEverywhere="true" chargersEverywhere="false" parkingSpacesEverywhere="true">sim_data/carparks.xml</carparks>
+        <seed>42</seed>
+        <trafficLights>sim_data/empty-tls.xml</trafficLights>
+        <buildings>vis_data/buildings.xml</buildings>
+        <bus>sim_data/bus_data/bus_config.xml</bus>
+    </simulation>
+    <output>
+        <log>
+            <console>
+                <channel severity="debug">setup</channel>
+                <channel severity="debug">Tasks</channel>
+                <channel severity="debug">general</channel>
+                <channel severity="warning">benchmark</channel>
+                <channel severity="warning">TrafficAssignment</channel>
+                <channel severity="warning">Routing</channel>
+            </console>
+        </log>
+        <dataItems>
+            <outputTypes default="sqlite">
+                <csv outputFolder="output"/>
+                <sqlite outputFolder="output"/>
+            </outputTypes>
+            <intervalBased>
+                <lane interval="01:00:00" outputName="1hour_bissen" outputType="csv" verbosity="all">
+                    <property>id</property>
+                    <property>roadLink</property>
+                    <property>agentcount</property>
+                    <property>maxspeed</property>
+                    <property>flow</property>
+                    <property>traversespeed</property>
+                </lane>
+                <carpark interval="01:00:00" outputName="carpark_bissen" outputType="csv">
+                    <property>location</property>
+                    <property>availability</property>
+                </carpark>
+            </intervalBased>
+        </dataItems>
+    </output>
+    <visualization>
+        <baseLayers>
+            <land>vis_data/border.xml</land>
+            <water>vis_data/water.xml</water>
+            <greenery>vis_data/wood.xml</greenery>
+        </baseLayers>
+        <buildings>
+            <levelSettings defaultLevelHeight="5.0" defaultLevelNumber="3"/>
+            <scaleFactor height="1.0"/>
+            <hidingDistance footprint="4000.0" shape3D="7000.0" shapeBorders="2000.0"/>
+            <companies>vis_data/companies.xml</companies>
+        </buildings>
+        <agentScaleFactor initial="1.0" maxPossible="128.0" minPossible="1.0"/>
+        <simulationControl>
+            <pace initial="50.0" maxPossible="1000.0" minPossible="0.01"/>
+        </simulationControl>
+        <camera minimumDistance="20.0"/>
+        <interaction/>
+        <colorThemes default="CityMoS-2023">
+            <theme name="CityMoS-2023">
+                <airport>80 80 80 255</airport>
+                <background>1 39 59 255</background>
+                <building>107 133 144 255</building>
+                <buildingBorder>40 40 40 255</buildingBorder>
+                <bus>238 112 26 255</bus>
+                <busDepot>140 142 140 255</busDepot>
+                <busStop>208 74 74 255</busStop>
+                <car>207 22 25 255</car>
+                <greenery>126 162 84 255</greenery>
+                <land>176 179 162 255</land>
+                <road>80 80 80 255</road>
+                <selection>14 255 126 255</selection>
+                <water>128 206 204 255</water>
+            </theme>
+        </colorThemes>
+        <heatmap expMovingAvgAlpha="0.3" expMovingAvgSize="10" maximum="adaptive" show="true" squareSize="500"/>
+        <cadModels>
+            <vehicles/>
+            <objects/>
+        </cadModels>
+    </visualization>
+</Config>

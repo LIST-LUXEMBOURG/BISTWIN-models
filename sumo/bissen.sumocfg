@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="network.xml"/>
+        <route-files value="trips/car_sorted_trips.xml , trips/truck_sorted_trips.xml , trips/bus_sorted_trips.xml"/> 
+        <additional-files value="visualization/buildings.poly.xml , visualization/water.poly.xml , visualization/wood.poly.xml, outputs.xml, parkings_and_busstops/busstops.xml , parkings_and_busstops/parkings.xml, vehtypes.xml"/>
+        <gui-settings-file value="gui_settings.xml"/>
+    </input>
+
+    <processing>
+        <ignore-route-errors value="true"/>
+    </processing>
+
+    <routing>
+        <device.rerouting.adaptation-steps value="30"/>
+        <device.rerouting.adaptation-interval value="20"/>
+    </routing>
+
+    <simulation>
+        <step-length value="1"/> 
+    </simulation>
+
+    <report>
+        <verbose value="true"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+</configuration>

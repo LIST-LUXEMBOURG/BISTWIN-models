@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<BusLines xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="4.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_BusLines.xsd">
+    <stops>
+        <stop code="10001" length="25.0" name="BISSEN Kraizung South" offset="33.3" roadLink="5266"/>
+        <stop code="10002" length="25.0" name="BISSEN Kiirch North" offset="22.41" roadLink="-1112760943"/>
+        <stop code="10003" length="25.0" name="BISSEN Steekraiz South" offset="26.66" roadLink="-4541"/>
+        <stop code="10004" length="34.0" name="ROOST Rouscht South" offset="35.08" roadLink="-1112760949"/>
+        <stop code="10005" length="25.0" name="BISSEN Heckels North" offset="254.6" roadLink="-5322"/>
+        <stop code="10006" length="25.0" name="BISSEN Geiwels North" offset="383.95" roadLink="-5327"/>
+        <stop code="10007" length="25.0" name="BISSEN Op der Millen West" offset="115.14" roadLink="-5330"/>
+        <stop code="10008" length="25.0" name="BISSEN Innovation Campus North" offset="120.0" roadLink="1112760566"/>
+        <stop code="10009" length="25.0" name="BISSEN Z.A.C. Klengbousbierg North" offset="16.17" roadLink="-1112760579"/>
+        <stop code="10010" length="15.0" name="BISSEN Um Sand North" offset="23.84" roadLink="-4438"/>
+        <stop code="10011" length="15.0" name="ROOST Mold Plant West" offset="220.0" roadLink="-941430607"/>
+        <stop code="10012" length="15.0" name="COLMAR-BERG Raedelsboesch North" offset="20.0" roadLink="-1100705562"/>
+        <stop code="11001" length="25.0" name="BISSEN Kraizung North" offset="30.73" roadLink="-5266"/>
+        <stop code="11002" length="25.0" name="BISSEN Kiirch South" offset="18.19" roadLink="1112761592"/>
+        <stop code="11003" length="25.0" name="BISSEN Steekraiz North" offset="26.47" roadLink="4541"/>
+        <stop code="11004" length="25.0" name="ROOST Rouscht North" offset="42.86" roadLink="1112760939"/>
+        <stop code="11005" length="25.0" name="BISSEN Heckels South" offset="35.0" roadLink="5322"/>
+        <stop code="11006" length="25.0" name="BISSEN Geiwels South" offset="371.54" roadLink="5327"/>
+        <stop code="11007" length="25.0" name="BISSEN op der Millen East" offset="183.14" roadLink="5330"/>
+        <stop code="11008" length="25.0" name="BISSEN Innovation Campus South" offset="90.0" roadLink="-1112760566"/>
+        <stop code="11009" length="25.0" name="BISSEN Z.A.C. Klengbousbierg South" offset="5.0" roadLink="-1112760582"/>
+        <stop code="11010" length="15.0" name="BISSEN Um Sand South" offset="95.35" roadLink="4438"/>
+        <stop code="11011" length="25.0" name="ROOST Mold Plant East" offset="220.0" roadLink="-1112760922"/>
+        <stop code="11012" length="15.0" name="COLMAR-BERG Raedelsboesch South" offset="340.0" roadLink="-4575"/>
+        <stop code="20000" length="25.0" name="Terminus Vichten" offset="44.34" roadLink="-4700"/>
+        <stop code="21000" length="25.0" name="Terminus Mersch" offset="64.93" roadLink="1112761622"/>
+        <stop code="22000" length="25.0" name="Terminus Ettel" offset="35.43" roadLink="1112761652"/>
+        <stop code="23000" length="25.0" name="Terminus Boevange" offset="55.0" roadLink="5180"/>
+    </stops>
+    <services>
+        <service code="119">
+            <route destTerminus="ter_21000" direction="1" origTerminus="ter_22000">
+                <schedule endTime="23:37" headway="00:30:00" startTime="05:07">
+                    <scheduleOverride fromTime="19:37" headway="01:00:00" name="Override 1" noDispatch="false" toTime="23:37"/>
+                </schedule>
+                <itinerary>
+                    <stop code="22000"/>
+                    <waypoint roadLink="-5451"/>
+                    <waypoint roadLink="-1112760457"/>
+                    <waypoint roadLink="1112760432"/>
+                    <waypoint roadLink="-1112761272"/>
+                    <waypoint roadLink="4526"/>
+                    <waypoint roadLink="-5711"/>
+                    <waypoint roadLink="5376"/>
+                    <stop code="10012"/>
+                    <waypoint roadLink="-5425"/>
+                    <stop code="10007"/>
+                    <waypoint roadLink="-3123"/>
+                    <stop code="10006"/>
+                    <stop code="10005"/>
+                    <stop code="10002"/>
+                    <waypoint roadLink="-4547"/>
+                    <stop code="10003"/>
+                    <waypoint roadLink="-4549"/>
+                    <waypoint roadLink="-6694"/>
+                    <waypoint roadLink="-5409"/>
+                    <waypoint roadLink="-4290"/>
+                    <stop code="11008"/>
+                    <waypoint roadLink="-5306"/>
+                    <stop code="11009"/>
+                    <waypoint roadLink="1112760705"/>
+                    <waypoint roadLink="-3253"/>
+                    <waypoint roadLink="-5225"/>
+                    <waypoint roadLink="-5310"/>
+                    <stop code="10004"/>
+                    <waypoint roadLink="5056"/>
+                    <waypoint roadLink="5060"/>
+                    <waypoint roadLink="1112760857"/>
+                    <waypoint roadLink="-1112760937"/>
+                    <waypoint roadLink="-4478"/>
+                    <waypoint roadLink="4988"/>
+                    <stop code="21000"/>
+                </itinerary>
+            </route>
+            <route destTerminus="ter_22000" direction="2" origTerminus="ter_21000">
+                <schedule endTime="23:27" headway="00:30:00" startTime="04:57">
+                    <scheduleOverride fromTime="20:27" headway="01:00:00" name="Override 1" noDispatch="false" toTime="23:27"/>
+                </schedule>
+                <itinerary>
+                    <stop code="21000"/>
+                    <waypoint roadLink="-118870770"/>
+                    <waypoint roadLink="-5177"/>
+                    <stop code="11004"/>
+                    <waypoint roadLink="1112760705"/>
+                    <waypoint roadLink="-127096355"/>
+                    <waypoint roadLink="-536670926"/>
+                    <stop code="10009"/>
+                    <waypoint roadLink="-6500"/>
+                    <stop code="10008"/>
+                    <waypoint roadLink="4290"/>
+                    <waypoint roadLink="5404"/>
+                    <stop code="11003"/>
+                    <waypoint roadLink="-890"/>
+                    <waypoint roadLink="4543"/>
+                    <stop code="11002"/>
+                    <waypoint roadLink="4632"/>
+                    <stop code="11005"/>
+                    <stop code="11006"/>
+                    <waypoint roadLink="-5156"/>
+                    <stop code="11012"/>
+                    <waypoint roadLink="-5377"/>
+                    <waypoint roadLink="-4531"/>
+                    <waypoint roadLink="-4529"/>
+                    <waypoint roadLink="-4528"/>
+                    <waypoint roadLink="-4526"/>
+                    <waypoint roadLink="-4517"/>
+                    <waypoint roadLink="4743"/>
+                    <waypoint roadLink="-5392"/>
+                    <waypoint roadLink="-213"/>
+                    <stop code="22000"/>
+                </itinerary>
+            </route>
+        </service>
+        <service code="936">
+            <route destTerminus="ter_21000" direction="1" origTerminus="ter_20000">
+                <schedule endTime="00:04" headway="01:00:00" startTime="06:04">
+                    <scheduleOverride fromTime="06:04" headway="00:30:00" noDispatch="false" toTime="07:04"/>
+                    <scheduleOverride fromTime="07:04" headway="01:00:00" noDispatch="false" toTime="22:04"/>
+                    <scheduleOverride fromTime="22:04" headway="02:00:00" noDispatch="false" toTime="00:04"/>
+                </schedule>
+                <itinerary>
+                    <stop code="20000"/>
+                    <waypoint roadLink="5263"/>
+                    <stop code="10001"/>
+                    <stop code="10002"/>
+                    <waypoint roadLink="-4547"/>
+                    <stop code="10003"/>
+                    <waypoint roadLink="-4549"/>
+                    <waypoint roadLink="-2985"/>
+                    <waypoint roadLink="-4537"/>
+                    <stop code="10004"/>
+                    <waypoint roadLink="-5799"/>
+                    <waypoint roadLink="-1112760863"/>
+                    <waypoint roadLink="-4478"/>
+                    <stop code="21000"/>
+                </itinerary>
+            </route>
+            <route destTerminus="ter_20000" direction="2" origTerminus="ter_21000">
+                <schedule endTime="23:40" headway="01:00:00" startTime="06:40"/>
+                <itinerary>
+                    <stop code="21000"/>
+                    <stop code="11004"/>
+                    <waypoint roadLink="4537"/>
+                    <waypoint roadLink="-1112760370"/>
+                    <stop code="11003"/>
+                    <waypoint roadLink="-370"/>
+                    <stop code="11002"/>
+                    <stop code="11001"/>
+                    <waypoint roadLink="-3571"/>
+                    <stop code="20000"/>
+                </itinerary>
+            </route>
+        </service>
+        <service code="937">
+            <route destTerminus="ter_21000" direction="1" origTerminus="ter_20000">
+                <schedule endTime="23:28" headway="01:00:00" startTime="05:28">
+                    <scheduleOverride fromTime="11:28" headway="02:00:00" name="Two" noDispatch="false" toTime="15:28"/>
+                    <scheduleOverride fromTime="19:28" headway="02:00:00" name="One" noDispatch="false" toTime="23:28"/>
+                </schedule>
+                <itinerary>
+                    <stop code="20000"/>
+                    <waypoint roadLink="-1056"/>
+                    <stop code="10001"/>
+                    <stop code="10002"/>
+                    <waypoint roadLink="-4547"/>
+                    <stop code="10003"/>
+                    <waypoint roadLink="-4549"/>
+                    <waypoint roadLink="-2985"/>
+                    <waypoint roadLink="-4537"/>
+                    <stop code="10004"/>
+                    <waypoint roadLink="-5799"/>
+                    <waypoint roadLink="-1112760937"/>
+                    <waypoint roadLink="-4478"/>
+                    <waypoint roadLink="4988"/>
+                    <stop code="21000"/>
+                </itinerary>
+            </route>
+            <route destTerminus="ter_20000" direction="2" origTerminus="ter_21000">
+                <schedule endTime="22:06" headway="01:00:00" startTime="06:06">
+                    <scheduleOverride fromTime="10:06" headway="02:00:00" name="Two 2" noDispatch="false" toTime="14:06"/>
+                    <scheduleOverride fromTime="20:06" headway="02:00:00" name="One 2" noDispatch="false" toTime="22:06"/>
+                </schedule>
+                <itinerary>
+                    <stop code="21000"/>
+                    <stop code="11004"/>
+                    <waypoint roadLink="-2984"/>
+                    <waypoint roadLink="4549"/>
+                    <stop code="11003"/>
+                    <waypoint roadLink="-370"/>
+                    <stop code="11002"/>
+                    <stop code="11001"/>
+                    <stop code="20000"/>
+                </itinerary>
+            </route>
+        </service>
+        <service code="941">
+            <route destTerminus="ter_22000" direction="1" origTerminus="ter_23000">
+                <schedule endTime="22:21" headway="01:00:00" startTime="05:21">
+                    <scheduleOverride fromTime="10:21" headway="02:00:00" name="Override 1" noDispatch="false" toTime="16:21"/>
+                    <scheduleOverride fromTime="18:21" headway="00:10:00" name="Override 2" noDispatch="false" toTime="22:21"/>
+                </schedule>
+                <itinerary>
+                    <stop code="23000"/>
+                    <stop code="11010"/>
+                    <stop code="10001"/>
+                    <waypoint roadLink="-4199"/>
+                    <stop code="10002"/>
+                    <stop code="10003"/>
+                    <waypoint roadLink="-4551"/>
+                    <waypoint roadLink="-4549"/>
+                    <waypoint roadLink="-4537"/>
+                    <stop code="10004"/>
+                    <waypoint roadLink="-5275"/>
+                    <waypoint roadLink="-4533"/>
+                    <stop code="11011"/>
+                    <waypoint roadLink="-4435"/>
+                    <waypoint roadLink="-4530"/>
+                    <waypoint roadLink="-4529"/>
+                    <waypoint roadLink="-4689"/>
+                    <waypoint roadLink="4743"/>
+                    <waypoint roadLink="-5392"/>
+                    <waypoint roadLink="-4360"/>
+                    <stop code="22000"/>
+                </itinerary>
+            </route>
+            <route destTerminus="ter_23000" direction="2" origTerminus="ter_22000">
+                <schedule endTime="23:03" headway="01:00:00" startTime="06:03">
+                    <scheduleOverride fromTime="09:03" headway="02:00:00" name="Override 1" noDispatch="false" toTime="17:03"/>
+                    <scheduleOverride fromTime="17:03" headway="00:30:00" name="Override 2" noDispatch="false" toTime="18:03"/>
+                    <scheduleOverride fromTime="19:03" headway="02:00:00" name="Override 3" noDispatch="false" toTime="23:03"/>
+                </schedule>
+                <itinerary>
+                    <stop code="22000"/>
+                    <waypoint roadLink="-1112761269"/>
+                    <waypoint roadLink="-1112760457"/>
+                    <waypoint roadLink="1112760432"/>
+                    <waypoint roadLink="-1112761272"/>
+                    <waypoint roadLink="-5711"/>
+                    <stop code="10011"/>
+                    <waypoint roadLink="-3391"/>
+                    <stop code="11004"/>
+                    <waypoint roadLink="5404"/>
+                    <waypoint roadLink="-1112760370"/>
+                    <stop code="11003"/>
+                    <waypoint roadLink="5271"/>
+                    <stop code="11002"/>
+                    <waypoint roadLink="1112760375"/>
+                    <stop code="11001"/>
+                    <waypoint roadLink="-5263"/>
+                    <stop code="23000"/>
+                </itinerary>
+            </route>
+        </service>
+    </services>
+</BusLines>

@@ -1,0 +1,6 @@
+output/
+**/vis_data/temp
+mrtline_*
+OFTA_*
+
+.DS_Store

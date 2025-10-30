@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Drivers xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_Drivers.xsd">
+    <driver id="1" name="Standard">
+        <tags>
+            <motorTags>
+                <any/>
+            </motorTags>
+            <transportTags>
+                <any/>
+            </transportTags>
+        </tags>
+        <properties>
+            <attribute name="Politeness Factor" type="distribution">
+                <uniform>
+                    <a>0.4</a>
+                    <b>0.6</b>
+                </uniform>
+            </attribute>
+            <attribute name="Lane Bias" type="double">
+                <double>0.0</double>
+            </attribute>
+            <attribute name="Rerouting Time Threshold" type="double">
+                <double>3600.0</double>
+            </attribute>
+        </properties>
+        <models>
+            <model name="CityMoS Car Following Model">
+                <attribute name="Distance Headway" type="distribution">
+                    <uniform>
+                        <a>1.5</a>
+                        <b>3.0</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Comfortable Acceleration" type="distribution">
+                    <uniform>
+                        <a>2.0</a>
+                        <b>3.0</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Comfortable Deceleration" type="distribution">
+                    <uniform>
+                        <a>1.2</a>
+                        <b>2.8</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Time Headway" type="distribution">
+                    <uniform>
+                        <a>1.0</a>
+                        <b>2.5</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Preferred Speed Factor" type="distribution">
+                    <uniform>
+                        <a>0.8</a>
+                        <b>1.2</b>
+                    </uniform>
+                </attribute>
+            </model>
+            <model name="CityMoS Lane Change Model">
+                <attribute name="Utility Threshold" type="distribution">
+                    <uniform>
+                        <a>1.0</a>
+                        <b>2.0</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Mandatory Distance Threshold" type="distribution">
+                    <normal>
+                        <mean>150.0</mean>
+                        <stddev>75.0</stddev>
+                        <min>10.0</min>
+                    </normal>
+                </attribute>
+            </model>
+        </models>
+    </driver>
+    <driver id="1000" name="Bus Driver">
+        <tags>
+            <motorTags>
+                <any/>
+            </motorTags>
+            <transportTags>
+                <bus/>
+            </transportTags>
+        </tags>
+        <properties>
+            <attribute name="Politeness Factor" type="double">
+                <double>0.1</double>
+            </attribute>
+            <attribute name="Lane Bias" type="double">
+                <double>-0.35</double>
+            </attribute>
+        </properties>
+        <models>
+            <model name="Intelligent Driver Model">
+                <attribute name="Distance Headway" type="double">
+                    <double>2.0</double>
+                </attribute>
+                <attribute name="Comfortable Acceleration" type="double">
+                    <double>1.0</double>
+                </attribute>
+                <attribute name="Comfortable Deceleration" type="double">
+                    <double>2.0</double>
+                </attribute>
+                <attribute name="Time Headway" type="double">
+                    <double>2.0</double>
+                </attribute>
+            </model>
+            <model name="CityMoS Lane Change Model">
+                <attribute name="Utility Threshold" type="double">
+                    <double>0.4</double>
+                </attribute>
+            </model>
+            <model name="Ignore Curve Speed Model"/>
+            <model name="Linear Approach Model">
+                <attribute name="Slow Down Distance m" type="double">
+                    <double>40.0</double>
+                </attribute>
+            </model>
+            <model name="Fixed Time Dwelling">
+                <attribute name="Dwelling Time s" type="double">
+                    <double>15.0</double>
+                </attribute>
+            </model>
+        </models>
+    </driver>
+    <driver id="1001" name="Lorry Driver">
+        <tags>
+            <motorTags>
+                <none/>
+            </motorTags>
+            <transportTags>
+                <private/>
+            </transportTags>
+        </tags>
+        <properties/>
+        <models>
+            <model name="CityMoS Car Following Model">
+                <attribute name="Comfortable Acceleration" type="double">
+                    <double>1.0</double>
+                </attribute>
+                <attribute name="Preferred Speed Factor" type="distribution">
+                    <uniform>
+                        <a>0.6</a>
+                        <b>0.8</b>
+                    </uniform>
+                </attribute>
+            </model>
+        </models>
+    </driver>
+    <driver id="1002" name="EV Driver">
+        <tags>
+            <motorTags>
+                <ev/>
+            </motorTags>
+            <transportTags>
+                <private/>
+            </transportTags>
+        </tags>
+        <properties>
+            <attribute name="Politeness Factor" type="distribution">
+                <uniform>
+                    <a>0.4</a>
+                    <b>0.6</b>
+                </uniform>
+            </attribute>
+            <attribute name="Lane Bias" type="double">
+                <double>0.0</double>
+            </attribute>
+            <attribute name="Rerouting Time Threshold" type="double">
+                <double>3600.0</double>
+            </attribute>
+        </properties>
+        <models>
+            <model name="CityMoS Car Following Model">
+                <attribute name="Distance Headway" type="distribution">
+                    <uniform>
+                        <a>1.5</a>
+                        <b>3.0</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Comfortable Acceleration" type="distribution">
+                    <uniform>
+                        <a>2.0</a>
+                        <b>3.0</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Comfortable Deceleration" type="distribution">
+                    <uniform>
+                        <a>1.2</a>
+                        <b>2.8</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Time Headway" type="distribution">
+                    <uniform>
+                        <a>1.0</a>
+                        <b>2.5</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Preferred Speed Factor" type="distribution">
+                    <uniform>
+                        <a>0.8</a>
+                        <b>1.2</b>
+                    </uniform>
+                </attribute>
+            </model>
+            <model name="CityMoS Lane Change Model">
+                <attribute name="Utility Threshold" type="distribution">
+                    <uniform>
+                        <a>1.0</a>
+                        <b>2.0</b>
+                    </uniform>
+                </attribute>
+                <attribute name="Mandatory Distance Threshold" type="distribution">
+                    <normal>
+                        <mean>150.0</mean>
+                        <stddev>75.0</stddev>
+                    </normal>
+                </attribute>
+            </model>
+        </models>
+    </driver>
+</Drivers>

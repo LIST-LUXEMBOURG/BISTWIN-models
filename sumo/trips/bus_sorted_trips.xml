@@ -1,0 +1,242 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <flow id="119_direction_2_flow_04:57" type="bus" departPos="stop" end="73620.0" begin="17820.0" period="1800.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="10009" duration="30" />
+    <stop busStop="10008" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11005" duration="30" />
+    <stop busStop="11006" duration="30" />
+    <stop busStop="11012" duration="30" />
+    <stop busStop="22000" duration="30" />
+  </flow>
+  <flow id="119_direction_1_flow_05:07" type="bus" departPos="stop" end="70620.0" begin="18420.0" period="1800.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10012" duration="30" />
+    <stop busStop="10007" duration="30" />
+    <stop busStop="10006" duration="30" />
+    <stop busStop="10005" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="11008" duration="30" />
+    <stop busStop="11009" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+  <flow id="941_direction_1_flow_05:21" type="bus" departPos="stop" end="37260.0" begin="19260.0" period="3600.0">
+    <stop busStop="23000" duration="30" />
+    <stop busStop="11010" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="11011" duration="30" />
+    <stop busStop="22000" duration="30" />
+  </flow>
+  <flow id="937_direction_1_flow_05:28" type="bus" departPos="stop" end="41280.0" begin="19680.0" period="3600.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+  <flow id="941_direction_2_flow_06:03" type="bus" departPos="stop" end="32580.0" begin="21780.0" period="3600.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10011" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="23000" duration="30" />
+  </flow>
+  <flow id="936_direction_1_flow_06:04" type="bus" departPos="stop" end="25440.0" begin="21840.0" period="1800.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+
+  <flow id="937_direction_2_flow_06:06" type="bus" departPos="stop" end="36360.0" begin="21960.0" period="3600.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="20000" duration="30" />
+  </flow>
+
+  <flow id="936_direction_2_flow_06:40" type="bus" departPos="stop" end="85200.0" begin="24000.0" period="3600.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="20000" duration="30" />
+  </flow>
+
+  <flow id="936_direction_1_flow_07:04" type="bus" departPos="stop" end="79440.0" begin="25440.0" period="3600.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+  <flow id="941_direction_2_flow_09:03" type="bus" departPos="stop" end="61380.0" begin="32580.0" period="7200.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10011" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="23000" duration="30" />
+  </flow>
+  <flow id="937_direction_2_flow_10:06" type="bus" departPos="stop" end="50760.0" begin="36360.0" period="7200.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="20000" duration="30" />
+  </flow>
+  <flow id="941_direction_1_flow_10:21" type="bus" departPos="stop" end="58860.0" begin="37260.0" period="7200.0">
+    <stop busStop="23000" duration="30" />
+    <stop busStop="11010" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="11011" duration="30" />
+    <stop busStop="22000" duration="30" />
+  </flow>
+  <flow id="937_direction_1_flow_11:28" type="bus" departPos="stop" end="55680.0" begin="41280.0" period="7200.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+  <flow id="937_direction_2_flow_14:06" type="bus" departPos="stop" end="72360.0" begin="50760.0" period="3600.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="20000" duration="30" />
+  </flow>
+  <flow id="937_direction_1_flow_15:28" type="bus" departPos="stop" end="70080.0" begin="55680.0" period="3600.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+  <flow id="941_direction_1_flow_16:21" type="bus" departPos="stop" end="66060.0" begin="58860.0" period="3600.0">
+    <stop busStop="23000" duration="30" />
+    <stop busStop="11010" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="11011" duration="30" />
+    <stop busStop="22000" duration="30" />
+  </flow>
+  <flow id="941_direction_2_flow_17:03" type="bus" departPos="stop" end="64980.0" begin="61380.0" period="1800.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10011" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="23000" duration="30" />
+  </flow>
+  <flow id="941_direction_2_flow_18:03" type="bus" departPos="stop" end="68580.0" begin="64980.0" period="3600.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10011" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="23000" duration="30" />
+  </flow>
+  <flow id="941_direction_1_flow_18:21" type="bus" departPos="stop" end="80460.0" begin="66060.0" period="600.0">
+    <stop busStop="23000" duration="30" />
+    <stop busStop="11010" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="11011" duration="30" />
+    <stop busStop="22000" duration="30" />
+  </flow>
+  <flow id="941_direction_2_flow_19:03" type="bus" departPos="stop" end="82980.0" begin="68580.0" period="7200.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10011" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="23000" duration="30" />
+  </flow>
+<flow id="937_direction_1_flow_19:28" type="bus" departPos="stop" end="84480.0" begin="70080.0" period="7200.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+
+
+  <flow id="119_direction_1_flow_19:37" type="bus" departPos="stop" end="85020.0" begin="70620.0" period="3600.0">
+    <stop busStop="22000" duration="30" />
+    <stop busStop="10012" duration="30" />
+    <stop busStop="10007" duration="30" />
+    <stop busStop="10006" duration="30" />
+    <stop busStop="10005" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="11008" duration="30" />
+    <stop busStop="11009" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+
+  <flow id="937_direction_2_flow_20:06" type="bus" departPos="stop" end="79560.0" begin="72360.0" period="7200.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11001" duration="30" />
+    <stop busStop="20000" duration="30" />
+  </flow>
+  <flow id="119_direction_2_flow_20:27" type="bus" departPos="stop" end="84420.0" begin="73620.0" period="3600.0">
+    <stop busStop="21000" duration="30" />
+    <stop busStop="11004" duration="30" />
+    <stop busStop="10009" duration="30" />
+    <stop busStop="10008" duration="30" />
+    <stop busStop="11003" duration="30" />
+    <stop busStop="11002" duration="30" />
+    <stop busStop="11005" duration="30" />
+    <stop busStop="11006" duration="30" />
+    <stop busStop="11012" duration="30" />
+    <stop busStop="22000" duration="30" />
+  </flow>
+
+  <flow id="936_direction_1_flow_22:04" type="bus" departPos="stop" end="86000.0" begin="79440.0" period="7200.0">
+    <stop busStop="20000" duration="30" />
+    <stop busStop="10001" duration="30" />
+    <stop busStop="10002" duration="30" />
+    <stop busStop="10003" duration="30" />
+    <stop busStop="10004" duration="30" />
+    <stop busStop="21000" duration="30" />
+  </flow>
+
+  </routes>

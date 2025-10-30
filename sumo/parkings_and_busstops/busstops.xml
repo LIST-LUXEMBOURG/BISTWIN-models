@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-04-22 18:15:56 by Eclipse SUMO netedit Version 1.12.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="/home/gharsallaoui/Desktop/Bistwin/Bistwin_Sumo/citymos_to_sumo/network.xml"/>
+    </input>
+
+    <output>
+        <output-file value="/home/gharsallaoui/Desktop/Bistwin/Bistwin_Sumo/citymos_to_sumo/network.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="false"/>
+    </processing>
+
+    <junctions>
+        <no-internal-links value="true"/>
+        <no-turnarounds value="true"/>
+        <junctions.corner-detail value="5"/>
+        <junctions.limit-turn-speed value="5.5"/>
+        <rectangular-lane-cut value="false"/>
+    </junctions>
+
+    <pedestrian>
+        <walkingareas value="false"/>
+    </pedestrian>
+
+    <netedit>
+        <additional-files value="/home/gharsallaoui/Desktop/Bistwin/Bistwin_Sumo/citymos_to_sumo/parkings_and_busstops/uptaed_busstops.xml"/>
+    </netedit>
+
+    <report>
+        <aggregate-warnings value="5"/>
+    </report>
+
+</configuration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <busStop id="10001" lane="5266_l_0" startPos="20.00" endPos="35.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10002" lane="1112760943_r_0" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10003" lane="4541_r_0" startPos="10.00" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10004" lane="1112760949_r_0" startPos="5.00" endPos="20.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10005" lane="5322_r_0" startPos="250.00" endPos="265.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10006" lane="5327_r_0" startPos="300.00" endPos="315.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10007" lane="5330_r_0" startPos="100.00" endPos="115.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10008" lane="1112760566_l_0" startPos="50.00" endPos="65.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10009" lane="1112760579_r_0" startPos="5.00" endPos="20.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10010" lane="4438_r_0" startPos="20.00" endPos="35.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10011" lane="941430607_r_0" startPos="200.00" endPos="215.00" friendlyPos="true" color="yellow"/>
+    <busStop id="10012" lane="1100705562_r_0" startPos="5.00" endPos="20.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11001" lane="5266_r_0" startPos="20.00" endPos="35.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11002" lane="1112761592_l_0" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11003" lane="4541_l_0" startPos="10.00" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11004" lane="1112760939_l_0" startPos="30.00" endPos="45.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11005" lane="5322_l_0" startPos="10.00" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11006" lane="5327_l_0" startPos="300.00" endPos="315.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11007" lane="5330_l_0" startPos="170.00" endPos="185.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11008" lane="1112760566_r_0" startPos="90.00" endPos="105.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11009" lane="1112760582_r_0" startPos="5.00" endPos="20.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11010" lane="4438_l_0" startPos="70.00" endPos="85.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11011" lane="1112760922_r_0" startPos="200.00" endPos="215.00" friendlyPos="true" color="yellow"/>
+    <busStop id="11012" lane="4575_r_0" startPos="310.00" endPos="325.00" friendlyPos="true" color="yellow"/>
+    <busStop id="20000" lane="4700_r_0" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="21000" lane="1112761622_l_0" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="22000" lane="1112761652_l_0" endPos="25.00" friendlyPos="true" color="yellow"/>
+    <busStop id="23000" lane="5180_l_0" endPos="25.00" friendlyPos="true" color="yellow"/>
+</additional>

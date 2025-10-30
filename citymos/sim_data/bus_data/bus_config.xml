@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<BusConfig xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_BusConfig.xsd">
+    <inputFiles>
+        <busLines>bus_routes.xml</busLines>
+        <busDepotsTermini>bus_depots_termini.xml</busDepotsTermini>
+        <busPassengerDemand>bus_stops_pax_board_alight_empty.csv</busPassengerDemand>
+    </inputFiles>
+    <models>
+        <model name="BusConfig">
+            <attribute name="BUS_ASSOCIATION_TO_BUS_DEPOT_ACTIVE" type="boolean">
+                <boolean>true</boolean>
+            </attribute>
+            <attribute name="DISPATCH_PREPARATION_DELAY" type="double">
+                <double>300.0</double>
+            </attribute>
+            <attribute name="MAX_ASSOCIATED_BUS_SERVICES_PER_BUS" type="double">
+                <double>1.0</double>
+            </attribute>
+            <attribute name="BUS_SERVICE_ASSOCIATION_EXPIRE_DURATION" type="double">
+                <double>0.0</double>
+            </attribute>
+            <attribute name="EBPT_ALLOW_TRIP_START_DELAY" type="boolean">
+                <boolean>true</boolean>
+            </attribute>
+        </model>
+        <model name="SendIdleBusBackToDepotModel">
+            <attribute name="idle_time_threshold" type="double">
+                <double>1440.0</double>
+            </attribute>
+        </model>
+    </models>
+</BusConfig>

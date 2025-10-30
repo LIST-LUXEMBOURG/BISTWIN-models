@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<BusDepotsTermini xmlns="https://xsd.citymos.net" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.0.0" xsi:schemaLocation="https://xsd.citymos.net CityMoS_BusDepotsTermini.xsd">
+    <depots>
+        <depot active="true" id="dep_1" name="Bissen Depot">
+            <display rotation="261.64" x="288913.665936" y="5520084.88483"/>
+            <locations>
+                <in>
+                    <roadLink id="5223" offset="0.0" side="outside"/>
+                </in>
+                <out>
+                    <roadLink id="5223" offset="0.0" side="outside"/>
+                </out>
+            </locations>
+            <parking>
+                <model name="Minimum Characteristics">
+                    <attribute name="bus_capacity" type="double">
+                        <double>30.0</double>
+                    </attribute>
+                    <attribute name="initial_bus_count" type="double">
+                        <double>0.0</double>
+                    </attribute>
+                    <attribute name="dispatchSelectionType" type="double">
+                        <double>1.0</double>
+                    </attribute>
+                </model>
+            </parking>
+        </depot>
+    </depots>
+    <termini>
+        <terminus id="ter_20000" name="Terminus Vichten">
+            <busStop code="20000"/>
+            <parking>
+                <model name="Minimum Characteristics">
+                    <attribute name="bus_capacity" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="initial_bus_count" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="dispatchSelectionType" type="double">
+                        <double>1.0</double>
+                    </attribute>
+                    <attribute name="sendBackToDepotSelectionType" type="double">
+                        <double>3.0</double>
+                    </attribute>
+                </model>
+            </parking>
+        </terminus>
+        <terminus id="ter_21000" name="Terminus Mersch">
+            <busStop code="21000"/>
+            <parking>
+                <model name="Minimum Characteristics">
+                    <attribute name="bus_capacity" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="initial_bus_count" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="dispatchSelectionType" type="double">
+                        <double>1.0</double>
+                    </attribute>
+                    <attribute name="sendBackToDepotSelectionType" type="double">
+                        <double>3.0</double>
+                    </attribute>
+                </model>
+            </parking>
+        </terminus>
+        <terminus id="ter_22000" name="Terminus Ettelbruck">
+            <busStop code="22000"/>
+            <parking>
+                <model name="Minimum Characteristics">
+                    <attribute name="bus_capacity" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="initial_bus_count" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="dispatchSelectionType" type="double">
+                        <double>1.0</double>
+                    </attribute>
+                    <attribute name="sendBackToDepotSelectionType" type="double">
+                        <double>3.0</double>
+                    </attribute>
+                </model>
+            </parking>
+        </terminus>
+        <terminus id="ter_23000" name="Terminus Boevange">
+            <busStop code="23000"/>
+            <parking>
+                <model name="Minimum Characteristics">
+                    <attribute name="bus_capacity" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="initial_bus_count" type="double">
+                        <double>10.0</double>
+                    </attribute>
+                    <attribute name="dispatchSelectionType" type="double">
+                        <double>1.0</double>
+                    </attribute>
+                    <attribute name="sendBackToDepotSelectionType" type="double">
+                        <double>3.0</double>
+                    </attribute>
+                </model>
+            </parking>
+        </terminus>
+    </termini>
+</BusDepotsTermini>

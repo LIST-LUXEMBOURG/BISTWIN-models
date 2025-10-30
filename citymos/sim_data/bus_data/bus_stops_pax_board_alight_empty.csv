@@ -1,0 +1,1 @@
+bus_stop_code(string),bus_service_no(string),starttime(float),endtime(float),boarding_count_total(int),alighting_count_total(int)
